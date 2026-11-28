@@ -40,6 +40,13 @@ public class ModItems {
 
     public static final DeferredItem<Item> POKEPORK = ITEMS.register("pokepork",
             () -> new Item(new Item.Properties().food(ModFoodProperties.POKEPORK)));
+
+    public static final DeferredItem<Item> PLANTMATTER = ITEMS.register("plantmatter",
+            () -> new Item(new Item.Properties().food(ModFoodProperties.PLANTMATTER)));
+
+    public static final DeferredItem<Item> BUGMATTER = ITEMS.register("bugmatter",
+            () -> new Item(new Item.Properties().food(ModFoodProperties.BUGMATTER)));
+
 public static void register(IEventBus eventBus) {ITEMS.register(eventBus);
 }
 }

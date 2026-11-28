@@ -101,6 +101,8 @@ public class CobblemonDelight {
             event.accept(ModItems.POKEFISH);
             event.accept(ModItems.POKELAMB);
             event.accept(ModItems.POKEPORK);
+            event.accept(ModItems.PLANTMATTER);
+            event.accept(ModItems.BUGMATTER);
         }
     }
 

@@ -1,0 +1,16 @@
+{
+  "target": "cobblemon:magikarp",
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "cobblemondelight:plantmatter",
+        "quantityRange": "0-1"
+      },
+      {
+        "item": "cobblemon:miracle_seed",
+        "percentage": 5.0
+      }
+    ]
+  }
+}

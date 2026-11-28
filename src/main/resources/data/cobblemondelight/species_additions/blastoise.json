@@ -1,0 +1,19 @@
+{
+  "target": "cobblemon:blastoise",
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "minecraft:turtle_scute",
+        "quantityRange": "0-3"
+      },
+      {
+        "item": "cobblemon:mystic_water",
+        "percentage": 25.0
+      },
+      {
+        "item": "cobblemondelight:raw_pokefish"
+      }
+    ]
+  }
+}

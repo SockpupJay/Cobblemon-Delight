@@ -1,0 +1,19 @@
+{
+  "target": "cobblemon:arcanine",
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "cobblemondelight:raw_pokebeef"
+      },
+      {
+        "item": "minecraft:bone",
+        "quantityRange": "0-2"
+      },
+      {
+        "item": "cobblemon:rawst_berry",
+        "percentage": 5.0
+      }
+    ]
+  }
+}

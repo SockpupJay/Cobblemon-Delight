@@ -1,0 +1,19 @@
+{
+  "target": "cobblemon:magikarp",
+  "drops": {
+    "amount": 3,
+    "entries": [
+      {
+        "item": "cobblemondelight:raw_pokefish"
+      },
+      {
+        "item": "cobblemon:waccan_berry",
+        "percentage": 2.5
+      },
+      {
+        "item": "minecraft:bone_meal",
+        "percentage": 5.0
+      }
+    ]
+  }
+}

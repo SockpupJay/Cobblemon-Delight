@@ -13,6 +13,11 @@ public class ModFoodProperties {
 
     public static final FoodProperties POKEFISH = new FoodProperties.Builder().nutrition(5).saturationModifier(6.0f).build();
 
+    public static final FoodProperties PLANTMATTER = new FoodProperties.Builder().nutrition(5).saturationModifier(6.0f).build();
+
+    public static final FoodProperties BUGMATTER = new FoodProperties.Builder().nutrition(5).saturationModifier(6.0f).build();
+
+
     public static final FoodProperties POKEPORK = new FoodProperties.Builder().nutrition(8).saturationModifier(12.8f).build();
 
     public static final FoodProperties RAW = new FoodProperties.Builder().nutrition(2).saturationModifier(1.2f)
