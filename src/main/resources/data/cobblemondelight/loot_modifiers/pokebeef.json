@@ -1,0 +1,14 @@
+{
+  "type": "cobblemondelight:replace_item",
+  "conditions": [
+    {
+      "condition": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "type": "cobblemon:pokemon"
+      }
+    }
+  ],
+  "target_item": "minecraft:beef",
+  "replacement_item": "cobblemondelight:raw_pokebeef"
+}

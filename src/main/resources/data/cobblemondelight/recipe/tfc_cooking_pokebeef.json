@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfc"
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "cobblemondelight:raw_pokebeef"
+  },
+  "result_item": {
+    "id": "cobblemondelight:pokebeef"
+  },
+  "temperature": 200
+}

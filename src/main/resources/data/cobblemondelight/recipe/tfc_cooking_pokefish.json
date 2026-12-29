@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfc"
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "cobblemondelight:raw_pokefish"
+  },
+  "result_item": {
+    "id": "cobblemondelight:pokefish"
+  },
+  "temperature": 200
+}

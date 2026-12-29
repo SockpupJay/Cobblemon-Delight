@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "cobblemondelight:raw_pokebeef",
+    "cobblemondelight:raw_pokechicken",
+    "cobblemondelight:raw_pokefish",
+    "cobblemondelight:raw_pokelamb",
+    "cobblemondelight:raw_pokepork",
+    "cobblemondelight:pokebeef",
+    "cobblemondelight:pokechicken",
+    "cobblemondelight:pokefish",
+    "cobblemondelight:pokelamb",
+    "cobblemondelight:pokepork"
+  ]
+}

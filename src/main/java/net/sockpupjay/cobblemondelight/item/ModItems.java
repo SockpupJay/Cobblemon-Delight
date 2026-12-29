@@ -47,6 +47,9 @@ public class ModItems {
     public static final DeferredItem<Item> BUGMATTER = ITEMS.register("bugmatter",
             () -> new Item(new Item.Properties().food(ModFoodProperties.BUGMATTER)));
 
-public static void register(IEventBus eventBus) {ITEMS.register(eventBus);
-}
+    public static void register(IEventBus eventBus) {
+        ITEMS.register(eventBus);
+    }
+
+
 }

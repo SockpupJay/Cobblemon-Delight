@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfc"
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "item": "cobblemondelight:raw_pokechicken"
+  },
+  "result_item": {
+    "id": "cobblemondelight:pokechicken"
+  },
+  "temperature": 200
+}
